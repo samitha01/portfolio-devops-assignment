@@ -111,11 +111,4 @@ We adopted a CI/CD workflow to solve these business pains:
 Deployment Process
 Our CI/CD pipeline automatically triggers on every push. The ci.yml verifies the build and structure on all branches, while deploy.yml confirms the production state upon merging to the main branch. All deployments are hosted via Vercel and can be verified through the GitHub Actions tab.
 
-Verification Checklist
-[x] Repository is PUBLIC.
 
-[x] All team members have visible commits.
-
-[x] CI/CD workflows show green status.
-
-[x] Application is responsive and accessible in incognito mode.
